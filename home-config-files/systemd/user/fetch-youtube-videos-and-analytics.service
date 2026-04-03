@@ -1,0 +1,7 @@
+[Unit]
+Description=Sunday 8:30 AM YouTube Analytics
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Projects/GitHub/youtube-analytics
+ExecStart=/bin/bash -lc 'npm run start'

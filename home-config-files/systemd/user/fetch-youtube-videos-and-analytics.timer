@@ -1,0 +1,10 @@
+[Unit]
+Description=Run YouTube Analytics every Sunday at 8:30 AM
+
+[Timer]
+OnCalendar=Sun *-*-* 08:30:00
+Persistent=true
+Timezone=Asia/Kolkata
+
+[Install]
+WantedBy=timers.target

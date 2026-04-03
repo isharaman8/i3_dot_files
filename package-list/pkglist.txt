@@ -157,6 +157,7 @@ gvfs-smb
 hardcode-fixer-git
 hardinfo2
 hdparm
+htop
 hwinfo
 hyperv
 i3-wm

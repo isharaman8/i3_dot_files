@@ -21,3 +21,8 @@ set --export PATH $BUN_INSTALL/bin $PATH
 # OpenClaw Completion
 source "/home/amank/.openclaw/completions/openclaw.fish"
 export PATH="$HOME/.npm-global/bin:$PATH"
+
+# Added by LM Studio CLI (lms)
+set -gx PATH $PATH /home/amank/.lmstudio/bin
+# End of LM Studio CLI section
+
