@@ -6,3 +6,5 @@ gogcli
 gtk2
 gtkmm
 nitrogen
+xfce4-artwork
+xfwm4-themes

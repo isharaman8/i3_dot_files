@@ -1,0 +1,7 @@
+[Unit]
+Description=Daily Hinduism Workflow Trigger
+
+[Service]
+Type=oneshot
+ExecStart=npm run trigger:worflow
+WorkingDirectory=/home/amank/Projects/personal-n8n-workflows/
