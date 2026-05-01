@@ -5,6 +5,7 @@ gnome-bluetooth
 gogcli
 gtk2
 gtkmm
+networkmanager-qt5
 nitrogen
 xfce4-artwork
 xfwm4-themes
