@@ -234,6 +234,7 @@ logrotate
 lsb-release
 lshw
 lsscsi
+lutris
 lvm2
 lxappearance
 man-db
@@ -346,6 +347,7 @@ pv
 python-pip
 python-pyparted
 python-pywal
+qbittorrent
 qqc2-breeze-style
 rate-mirrors-bin
 refind
@@ -421,6 +423,7 @@ variety
 vim
 vimix-cursors
 visual-studio-code-bin
+vlc
 volumeicon
 vpnc
 wacomtablet
