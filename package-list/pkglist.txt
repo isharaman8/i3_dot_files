@@ -185,6 +185,7 @@ intel-ucode
 inxi
 iw
 iwd
+jdownloader2
 jfsutils
 jq
 kactivitymanagerd
