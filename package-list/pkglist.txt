@@ -224,6 +224,7 @@ libksysguard
 libmtp
 libopenraw
 libplasma
+libreoffice-fresh
 libusb-compat
 linux
 linux-atm
