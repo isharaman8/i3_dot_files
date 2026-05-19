@@ -1,4 +1,5 @@
 accounts-qml-module
+anytype-bin
 appstream-qt5
 blueberry
 cursor-bin

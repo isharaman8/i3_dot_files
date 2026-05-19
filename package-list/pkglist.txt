@@ -11,6 +11,7 @@ alsa-firmware
 alsa-lib
 alsa-plugins
 alsa-utils
+anytype-bin
 appstream
 appstream-qt5
 arc-gtk-theme
@@ -287,6 +288,7 @@ nvidia-580xx-dkms
 nvidia-prime
 nvidia-settings
 nvme-cli
+obsidian
 ocean-sound-theme
 ocs-url
 oh-my-zsh-git
@@ -531,6 +533,7 @@ yakuake
 yay-git
 yazi
 yt-dlp
+zed
 zsh
 zsh-completions
 zsh-syntax-highlighting
