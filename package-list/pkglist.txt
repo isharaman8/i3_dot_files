@@ -534,6 +534,7 @@ yay-git
 yazi
 yt-dlp
 zed
+zip
 zsh
 zsh-completions
 zsh-syntax-highlighting
