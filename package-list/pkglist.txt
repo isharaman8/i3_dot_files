@@ -341,6 +341,7 @@ polkit-kde-agent
 polybar
 poppler-glib
 poppler-qt5
+postman-bin
 powerdevil
 ppp
 pptpclient
