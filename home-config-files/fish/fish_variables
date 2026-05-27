@@ -6,7 +6,7 @@ SETUVAR --export N8N_API_KEY:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9\x2eeyJzdWIiOiI
 SETUVAR --export N8N_BASE_URL:http\x3a//100\x2e77\x2e121\x2e67\x3a5678
 SETUVAR --export --path N8N_MIGRATE_FS_STORAGE_PATH:true
 SETUVAR --export N8N_SECURE_COOKIE:false
-SETUVAR --export VISUAL:nano
+SETUVAR --export VISUAL:nvim
 SETUVAR __fish_initialized:4300
 SETUVAR _fisher_jorgebucaran_2F_fisher_files:\x7e/\x2econfig/fish/functions/fisher\x2efish\x1e\x7e/\x2econfig/fish/completions/fisher\x2efish
 SETUVAR _fisher_jorgebucaran_2F_nvm_2E_fish_files:\x7e/\x2econfig/fish/functions/_nvm_index_update\x2efish\x1e\x7e/\x2econfig/fish/functions/_nvm_list\x2efish\x1e\x7e/\x2econfig/fish/functions/_nvm_version_activate\x2efish\x1e\x7e/\x2econfig/fish/functions/_nvm_version_deactivate\x2efish\x1e\x7e/\x2econfig/fish/functions/nvm\x2efish\x1e\x7e/\x2econfig/fish/conf\x2ed/nvm\x2efish\x1e\x7e/\x2econfig/fish/completions/nvm\x2efish

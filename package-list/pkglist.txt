@@ -98,7 +98,6 @@ cryptsetup
 cups
 cups-filters
 cups-pdf
-cursor-bin
 dbeaver
 dconf-editor
 ddrescue
