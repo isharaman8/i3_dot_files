@@ -9,5 +9,6 @@ gtkmm
 networkmanager-qt5
 nitrogen
 python-pkg_resources
+python-pywal
 xfce4-artwork
 xfwm4-themes
