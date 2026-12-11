@@ -44,6 +44,7 @@ arcolinux-local-applications-all-hide-git
 arcolinux-local-applications-git
 arcolinux-local-xfce4-git
 arcolinux-logo-git
+arcolinux-logout
 arcolinux-meta-log
 arcolinux-mirrorlist-git
 arcolinux-nitrogen-git
@@ -81,6 +82,7 @@ bluedevil
 bluez
 bluez-libs
 bluez-utils
+brave-bin
 breeze
 breeze-gtk
 breeze-plymouth
@@ -135,7 +137,6 @@ feh
 ffmpegthumbnailer
 ffmpegthumbs
 file-roller
-firefox
 fish
 flatpak-kcm
 font-manager

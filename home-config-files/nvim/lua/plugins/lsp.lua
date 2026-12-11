@@ -6,7 +6,6 @@ return {
   config = function()
     local lspconfig = require("lspconfig")
     local capabilities = require("cmp_nvim_lsp").default_capabilities()
-    -- local util = require("lspconfig.util")
 
     -- 🔧 Global Diagnostic Settings
     vim.diagnostic.config({
@@ -71,47 +70,5 @@ return {
         },
       },
     })
-
-    lspconfig.bashls.setup({
-      capabilities = capabilities,
-    })
-
-    lspconfig.lua_ls.setup({
-      capabilities = capabilities,
-      settings = {
-        Lua = {
-          runtime = {
-            version = "LuaJIT", -- Neovim uses LuaJIT
-          },
-          diagnostics = {
-            globals = { "vim" }, -- prevent "undefined global 'vim'" error
-          },
-          workspace = {
-            library = vim.api.nvim_get_runtime_file("", true),
-            checkThirdParty = false, -- avoid popup asking about third-party
-          },
-          telemetry = {
-            enable = false,
-          },
-        },
-      },
-    })
-
-    -- local function lsp_on_attach(client, bufnr)
-    --   -- optional: show hover on CursorHold
-    --   -- vim.api.nvim_buf_set_option(bufnr, "omnifunc", "v:lua.vim.lsp.omnifunc")
-    -- end
-    --
-    -- lspconfig.eslint.setup({
-    --   capabilities = capabilities,
-    --   -- on_attach = lsp_on_attach,
-    --   -- optional: make eslint server start in project roots only
-    --   root_dir = function(fname)
-    --     return util.root_pattern(".eslintrc*", "package.json", ".git")(fname)
-    --   end,
-    --   settings = {
-    --     -- keep default behavior; you can tune rules here if needed
-    --   },
-    -- })
   end,
 }
