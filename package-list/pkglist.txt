@@ -146,6 +146,7 @@ garcon
 ghostscript
 git
 github-cli
+glow
 gnome-disk-utility
 gnome-keyring
 go

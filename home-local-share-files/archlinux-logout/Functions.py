@@ -27,7 +27,7 @@ if os.path.isfile(home + "/.config/archlinux-logout/archlinux-logout.conf"):
     config = home + "/.config/archlinux-logout/archlinux-logout.conf"
 else:
     config = "".join([str(Path(__file__).parents[3]), "/etc/archlinux-logout.conf"])
-root_config = "".join([str(Path(__file__).parents[3]), "/etc/archlinux-logout.conf"])
+root_config = "/etc/archlinux-logout.conf"
 
 
 def _get_position(lists, value):
