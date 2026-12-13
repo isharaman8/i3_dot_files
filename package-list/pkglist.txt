@@ -91,6 +91,7 @@ btop
 btrfs-progs
 bun
 catfish
+claude-desktop
 clonezilla
 conky-lua-archers
 conky-manager2
