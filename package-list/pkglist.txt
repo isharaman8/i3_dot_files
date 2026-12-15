@@ -153,6 +153,7 @@ gnome-keyring
 go
 gocryptfs
 gogcli
+golangci-lint
 google-chrome
 gpart
 gparted
