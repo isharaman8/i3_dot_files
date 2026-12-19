@@ -86,6 +86,7 @@ brave-bin
 breeze
 breeze-gtk
 breeze-plymouth
+brightnessctl
 broadcom-wl-dkms
 btop
 btrfs-progs
@@ -369,6 +370,7 @@ ristretto
 rofi-greenclip
 rofi-lbonn-wayland
 rp-pppoe
+rscode-bin
 rsync
 rtl8821cu-morrownr-dkms-git
 sardi-icons
