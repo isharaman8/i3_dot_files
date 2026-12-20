@@ -259,6 +259,7 @@ mkinitcpio-nfs-utils
 mkinitcpio-openswap
 mobile-broadband-provider-info
 modemmanager
+mokutil
 most
 mousepad
 mtools
