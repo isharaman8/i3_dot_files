@@ -461,3 +461,6 @@ exec_always --no-startup-id bash ~/.conky/conky-startup.sh
 
 # gnome polkit
 exec_always /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
+
+# Export this session's environment so xdg-desktop-portal uses the right backend
+exec --no-startup-id dbus-update-activation-environment --systemd DISPLAY XAUTHORITY XDG_CURRENT_DESKTOP=i3 XDG_SESSION_TYPE=x11
