@@ -389,6 +389,7 @@ sparklines-git
 spectacle
 squashfs-tools
 steam
+studio-3t
 sublime-text-4
 sudo
 surfn-icons-git

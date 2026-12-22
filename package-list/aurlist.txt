@@ -12,6 +12,7 @@ nitrogen
 python-pkg_resources
 python-pywal
 rscode-bin
+studio-3t
 wacomtablet
 xfce4-artwork
 xfwm4-themes
