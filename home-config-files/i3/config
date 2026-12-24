@@ -20,15 +20,12 @@ exec_always --no-startup-id $HOME/.config/polybar/launch.sh --forest
 
 # --- Appearance ---
 for_window [class="^.*"] border pixel 2
-gaps inner 8
-gaps outer 6
-gaps top 32
 
 #                       border  backgr. text    indicator
-client.focused          #88C0D0 #88C0D0 #2E3440 #88C0D0
-client.unfocused        #4C566A #3B4252 #D8DEE9 #4C566A
-client.focused_inactive #4C566A #3B4252 #D8DEE9 #4C566A
-client.urgent           #BF616A #BF616A #ECEFF4 #BF616A
+client.focused          #5A5A5A #1A1A1A #FFFFFF #5A5A5A
+client.unfocused        #1A1A1A #000000 #888888 #1A1A1A
+client.focused_inactive #1A1A1A #000000 #888888 #1A1A1A
+client.urgent           #BF616A #BF616A #FFFFFF #BF616A
 
 # --- App rules ---
 for_window [class="firefox"] move to workspace 2
