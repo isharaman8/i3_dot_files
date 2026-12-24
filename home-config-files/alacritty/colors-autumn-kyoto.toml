@@ -1,6 +1,6 @@
 
 [colors.primary]
-background = "#1f1f1f"     # Deep neutral black
+background = "#000000"
 foreground = "#e9e3d0"     # Soft parchment white
 
 [colors.normal]
