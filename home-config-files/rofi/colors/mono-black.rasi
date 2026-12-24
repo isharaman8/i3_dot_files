@@ -1,0 +1,10 @@
+/* Black and grey, matches the i3 and polybar colours */
+
+* {
+    background:     #000000FF;
+    background-alt: #1A1A1AFF;
+    foreground:     #D0D0D0FF;
+    selected:       #5A5A5AFF;
+    active:         #9A9A9AFF;
+    urgent:         #BF616AFF;
+}
