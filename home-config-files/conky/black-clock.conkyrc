@@ -1,0 +1,42 @@
+-- Black clock, adapted from JA-Phone-Year-Gray (Jesse Avalos / Erik Dubois)
+conky.config = {
+	background = true,
+	double_buffer = true,
+	total_run_times = 0,
+	use_xft = true,
+	override_utf8_locale = true,
+	no_buffers = true,
+	cpu_avg_samples = 2,
+	net_avg_samples = 2,
+	short_units = true,
+	draw_shades = false,
+	draw_outline = false,
+	draw_borders = false,
+	draw_graph_borders = false,
+	-- 'desktop' keeps i3 from tiling it; solid black needs no compositor
+	own_window = true,
+	own_window_class = 'Conky',
+	own_window_type = 'desktop',
+	own_window_hints = 'undecorated,below,sticky,skip_taskbar,skip_pager',
+	own_window_argb_visual = false,
+	own_window_transparent = false,
+	own_window_colour = '#000000',
+	default_color = '#D0D0D0',
+	color1 = '#FFFFFF',
+	color2 = '#9A9A9A',
+	color3 = '#444444',
+	update_interval = 5,
+	alignment = 'top_left',
+	gap_x = 60,
+	gap_y = 90,
+	minimum_width = 430, minimum_height = 100,
+	maximum_width = 430,
+};
+conky.text = [[
+${offset 110}${color2}${font Aliquam:size=90}${time %I}${color1}
+${offset 120}${voffset -40}${font Aliquam:bold:size=74}${time %M}${font Aliquam:bold:size=12}${color2}
+${offset 88}${voffset 10}${time %p - %A %B, %d}${font Aliquam:bold:size=65}${color1}
+${offset 143}${voffset -80}${execi 3600 date +%Y | cut -c 1}${voffset -20}
+${offset 143}${execi 3600 date +%Y | cut -c 2}${font Aliquam:size=65}${color2}
+${offset 154}${voffset -20}${execi 3600 date +%Y | cut -c 3}
+${offset 146}${voffset -20}${execi 3600 date +%Y | cut -c 4}]];

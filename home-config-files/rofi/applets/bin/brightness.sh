@@ -10,8 +10,8 @@ source "$HOME"/.config/rofi/applets/shared/theme.bash
 theme="$type/$style"
 
 # Brightness Info
-backlight="$(printf "%.0f\n" `light -G`)"
-card="`light -L | grep 'backlight' | head -n1 | cut -d'/' -f3`"
+backlight="$(brightnessctl -m | cut -d, -f4 | tr -d '%')"
+card="$(brightnessctl -m | cut -d, -f1)"
 
 if [[ $backlight -ge 0 ]] && [[ $backlight -le 29 ]]; then
     level="Low"
@@ -79,13 +79,13 @@ run_rofi() {
 # Execute Command
 run_cmd() {
 	if [[ "$1" == '--opt1' ]]; then
-		light -A 5
+		brightnessctl set +5%
 	elif [[ "$1" == '--opt2' ]]; then
-		light -S 25
+		brightnessctl set 25%
 	elif [[ "$1" == '--opt3' ]]; then
-		light -U 5
+		brightnessctl set 5%-
 	elif [[ "$1" == '--opt4' ]]; then
-		xfce4-power-manager-settings
+		systemsettings kcm_powerdevil
 	fi
 }
 

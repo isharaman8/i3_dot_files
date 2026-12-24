@@ -1,0 +1,58 @@
+-- Black system panel, adapted from AK-Wiu
+conky.config = {
+	background = true,
+	double_buffer = true,
+	total_run_times = 0,
+	use_xft = true,
+	override_utf8_locale = true,
+	no_buffers = true,
+	cpu_avg_samples = 2,
+	net_avg_samples = 2,
+	short_units = true,
+	draw_shades = false,
+	draw_outline = false,
+	draw_borders = false,
+	draw_graph_borders = false,
+	-- 'desktop' keeps i3 from tiling it; solid black needs no compositor
+	own_window = true,
+	own_window_class = 'Conky',
+	own_window_type = 'desktop',
+	own_window_hints = 'undecorated,below,sticky,skip_taskbar,skip_pager',
+	own_window_argb_visual = false,
+	own_window_transparent = false,
+	own_window_colour = '#000000',
+	default_color = '#D0D0D0',
+	color1 = '#FFFFFF',
+	color2 = '#9A9A9A',
+	color3 = '#444444',
+	update_interval = 3,
+	font = 'DejaVu Sans:size=10',
+	alignment = 'top_right',
+	gap_x = 60,
+	gap_y = 90,
+	minimum_width = 260, minimum_height = 100,
+	maximum_width = 260,
+};
+conky.text = [[
+${color1}${font Zekton:bold:size=11}SYSTEM ${color3}${hr 2}${color}${font}
+${voffset 6}Kernel${alignr}${kernel}
+${voffset 4}Uptime${alignr}${uptime_short}
+${voffset 4}CPU temp${alignr}${hwmon coretemp temp 1}°C
+${voffset 4}CPU  ${cpu cpu0}%${alignr}${color2}${cpubar cpu0 8,90}${color}
+${voffset 4}RAM  ${memperc}%${alignr}${color2}${membar 8,90}${color}
+${voffset 4}Swap  ${swapperc}%${alignr}${color2}${swapbar 8,90}${color}
+${voffset 4}Battery  ${battery_percent BAT0}%${alignr}${color2}${battery_bar 8,90 BAT0}${color}
+
+${color1}${font Zekton:bold:size=11}DISK ${color3}${hr 2}${color}${font}
+${voffset 6}Root  ${fs_used /} / ${fs_size /}${alignr}${color2}${fs_bar 8,90 /}${color}
+
+${color1}${font Zekton:bold:size=11}NETWORK ${color3}${hr 2}${color}${font}
+${voffset 6}Signal  ${wireless_link_qual_perc wlan0}%${alignr}${color2}${wireless_link_bar 8,90 wlan0}${color}
+${voffset 4}Down${alignr}${downspeed wlan0}
+${voffset 4}Up${alignr}${upspeed wlan0}
+
+${color1}${font Zekton:bold:size=11}PROCESSES ${color3}${hr 2}${color}${font}
+${voffset 6}${top name 1}${alignr}${top cpu 1}%
+${voffset 4}${top name 2}${alignr}${top cpu 2}%
+${voffset 4}${top name 3}${alignr}${top cpu 3}%
+]];
