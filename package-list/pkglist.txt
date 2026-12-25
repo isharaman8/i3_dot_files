@@ -539,6 +539,7 @@ xorg-xvinfo
 xorg-xwd
 xorg-xwininfo
 xorg-xwud
+xss-lock
 yad
 yakuake
 yay-git

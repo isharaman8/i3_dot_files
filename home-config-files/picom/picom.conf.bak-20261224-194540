@@ -1,0 +1,11 @@
+# Minimal picom config: no blur, fading, shadows or rounded corners.
+backend = "glx";
+use-damage = true;
+
+# Tearing is already handled by TearFree in the Xorg modesetting driver.
+vsync = false;
+
+# Slightly transparent terminal. Delete this block for fully opaque windows.
+opacity-rule = [
+  "90:class_g = 'Alacritty'"
+];
