@@ -452,6 +452,7 @@ wpa_supplicant
 wttr
 wvdial
 xapp
+xclip
 xdg-desktop-portal-gtk
 xdg-desktop-portal-kde
 xdg-user-dirs

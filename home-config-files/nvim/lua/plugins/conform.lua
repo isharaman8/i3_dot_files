@@ -20,7 +20,7 @@ return {
       html = { "prettier" },
       yaml = { "prettier" },
       markdown = { "prettier" },
-      go = { "goimports" },
+      go = { "goimports", "gofumpt" },
       c = { "clang_format" },
       cpp = { "clang_format" },
       python = { "black" },

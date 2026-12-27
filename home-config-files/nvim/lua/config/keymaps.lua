@@ -4,7 +4,6 @@
 local map = vim.keymap.set
 
 map("n", "<C-f>", LazyVim.pick("live_grep"), { desc = "Grep (Root Dir)" })
-map("i", "<CR>", "<CR>")
 
 -- Show diagnostic float (copyable)
 map("n", "<leader>de", function()

@@ -4,4 +4,4 @@ SETUVAR --export ANDROID_HOME:/home/amank/Android/Sdk
 SETUVAR --export EDITOR:nvim
 SETUVAR --export VISUAL:nvim
 SETUVAR __fish_initialized:4300
-SETUVAR fish_user_paths:/opt/VSCode\x2dlinux\x2dx64/bin
+SETUVAR fish_user_paths:/home/amank/go/bin\x1e/opt/VSCode\x2dlinux\x2dx64/bin
