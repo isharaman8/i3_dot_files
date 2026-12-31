@@ -426,6 +426,7 @@ tumbler
 udftools
 udiskie
 udisks2
+ueberzugpp
 unace
 unifetch
 unrar
